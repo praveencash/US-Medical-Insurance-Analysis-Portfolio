@@ -1,0 +1,67 @@
+# US Medical Insurance Dataset Analysis
+
+## Overview
+This project analyzes a medical insurance dataset to explore patterns in patient demographics and insurance charges. The goal is to understand how factors like age, BMI, smoking status, number of children, and region influence medical costs. The analysis also includes visualizations to make insights easy to interpret.
+
+---
+
+## Dataset
+- File: `insurance.csv`
+- Columns:
+  - `age` — Age of the patient
+  - `sex` — Gender of the patient
+  - `bmi` — Body Mass Index of the patient
+  - `children` — Number of children
+  - `smoker` — Smoker status (yes/no)
+  - `region` — Residential region
+  - `charges` — Medical insurance charges
+
+> Note: There is no missing data in this dataset.
+
+---
+
+## Tools & Libraries
+- Python 3
+- CSV (for reading dataset)
+- Matplotlib & Seaborn (for visualizations)
+- NumPy (for calculations)
+
+---
+
+## Analysis & Features
+The analysis covers the following:
+- Calculated average age and BMI of patients
+- Found the average age of patients with children
+- Compared insurance charges between smokers and non-smokers
+- Checked distribution of patients by region
+- Explored correlations between numerical features (age, BMI, children) and insurance charges
+
+---
+
+## Visualizations
+The project includes the following visualizations:
+
+1. **Regional Distribution of Patients**  
+   A bar chart shows how many individuals belong to each region. It helps understand the geographic distribution of the dataset.
+
+2. **Insurance Charges: Smokers vs Non-Smokers**  
+   A boxplot compares charges for smokers and non-smokers. This highlights how smoking status affects medical insurance costs.
+
+3. **BMI vs Insurance Charges**  
+   A scatter plot shows the relationship between BMI and insurance charges. Smokers are highlighted to show differences in costs.
+
+---
+
+## Key Insights
+- Smokers pay significantly higher insurance charges — smoking is a strong cost driver.
+- BMI has a moderate positive correlation with charges — higher BMI often leads to higher costs.
+- Age is also moderately correlated with charges — older individuals tend to have higher costs.
+- Children and sex have weaker influence on charges.
+- Regional distribution of patients is fairly balanced, reducing geographic bias.
+
+---
+
+## How to Run
+1. Open `us-medical-insurance-costs.ipynb` in Jupyter Notebook.
+2. Make sure `insurance.csv` is in the same folder.
+3. Run all cells.
